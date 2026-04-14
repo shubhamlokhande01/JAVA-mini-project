@@ -1,5 +1,5 @@
-# Use a lightweight OpenJDK base image
-FROM openjdk:17-jdk-slim
+# Use a supported JDK base image
+FROM eclipse-temurin:17-jdk
 
 # Set the working directory
 WORKDIR /app
